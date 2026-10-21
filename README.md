@@ -46,7 +46,7 @@ Building practical applications, learning modern technologies, and turning ideas
   <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,supabase,mysql" alt="Node.js, Express, Firebase, Supabase and MySQL" />
 </p>
 
-### 🛠️ Development Tools
+### Development Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, Visual Studio Code and Figma" />
