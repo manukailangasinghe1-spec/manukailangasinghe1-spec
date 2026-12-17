@@ -23,13 +23,35 @@
 I'm a **Software Engineering undergraduate at the Open University of Sri Lanka (OUSL)** who enjoys turning ideas into working software. Most of my time goes into full-stack web apps — from React and Next.js frontends to Python and Supabase/PostgreSQL backends — and lately I'm exploring **AI & Machine Learning**.
 
 ```ts
-const manuka = {
-  role: "Software Engineering Undergraduate",
-  focus: ["Full-stack web development", "Business applications", "AI & ML"],
-  currentlyBuilding: ["TapRide", "EECO POS", "EECO AROMA Store"],
-  learning: ["System design", "Testing", "Machine Learning"],
-  location: "Sri Lanka 🇱🇰",
-};
+type Project = { name: string; about: string; stack: string[] };
+
+class Developer {
+  readonly name = "Manuka Ilangasinghe";
+  readonly role = "Software Engineering Undergraduate @ OUSL";
+  readonly location = "Sri Lanka 🇱🇰";
+
+  stack = {
+    frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+    backend:  ["FastAPI", "Node.js", "Supabase", "Firebase"],
+    database: ["PostgreSQL", "MySQL"],
+    tools:    ["Git", "Docker", "GitHub Actions", "Figma"],
+  };
+
+  projects: Project[] = [
+    { name: "TapRide",          about: "Digital wallet & QR bus fares", stack: ["React", "FastAPI"] },
+    { name: "EECO POS",         about: "Point-of-sale & orders",        stack: ["Next.js", "Firebase"] },
+    { name: "EECO AROMA Store", about: "Online store",                   stack: ["Next.js", "Supabase"] },
+  ];
+
+  learning = ["System design", "Testing", "Machine Learning"];
+  goal = "Build reliable software that solves real problems";
+
+  sayHi(): string {
+    return `Hi, I'm ${this.name}! Let's build something together 🚀`;
+  }
+}
+
+console.log(new Developer().sayHi());
 ```
 
 ---
